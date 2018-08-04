@@ -1,0 +1,1 @@
+Ini adalah percobaan wiki dari github untuk memaksimalkan situs web saya. Puisi perpisahan, puisi cinta, puisi kasih sayang, puisi rindu dan [puisi perpisahan sekolah](https://www.infohpmurah.com/2018/07/32-kumpulan-puisi-perpisahan-paling.html)
